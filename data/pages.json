@@ -1,0 +1,10 @@
+{
+  "INV-101": {"1": "Synthetic source document: INV-101, page 1. Northbank Studio billed and received USD 12,000.10 for design services on 2026-11-02. This fixture contains invented business records."},
+  "INV-102": {"1": "Synthetic source document: INV-102, page 1. Cover sheet for the November support engagement. The invoice detail is on page 2.", "2": "Synthetic source document: INV-102, page 2. Northbank Studio billed and received USD 7,800.20 for support services on 2026-11-08."},
+  "CREDIT-103": {"1": "Synthetic source document: CREDIT-103, page 1. A USD 500.00 customer refund reduces service revenue and cash on 2026-11-11."},
+  "BILL-201": {"1": "Synthetic source document: BILL-201, page 1. Contractor services of USD 6,400.15 were paid on 2026-11-14."},
+  "BILL-202": {"1": "Synthetic source document: BILL-202, page 1. Studio rent of USD 3,000.05 was paid on 2026-11-20."},
+  "BILL-203": {"1": "Synthetic source document: BILL-203, page 1. Software subscriptions of USD 450.10 were paid on 2026-11-25."},
+  "INV-104": {"1": "Synthetic source document: INV-104, page 1. Service revenue of USD 900.00 was billed and received on 2026-12-02."},
+  "BILL-204": {"1": "Synthetic source document: BILL-204, page 1. Software subscriptions of USD 200.00 were paid on 2026-12-03."}
+}

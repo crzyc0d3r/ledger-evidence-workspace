@@ -1,0 +1,17 @@
+entry_id,date,account,role,debit,credit,document,page
+J001,2026-11-02,Cash,asset,12000.10,0,INV-101,1
+J001,2026-11-02,Service revenue,revenue,0,12000.10,INV-101,1
+J002,2026-11-08,Cash,asset,7800.20,0,INV-102,2
+J002,2026-11-08,Service revenue,revenue,0,7800.20,INV-102,2
+J003,2026-11-11,Service revenue,revenue,500.00,0,CREDIT-103,1
+J003,2026-11-11,Cash,asset,0,500.00,CREDIT-103,1
+J004,2026-11-14,Contractor expense,expense,6400.15,0,BILL-201,1
+J004,2026-11-14,Cash,asset,0,6400.15,BILL-201,1
+J005,2026-11-20,Rent expense,expense,3000.05,0,BILL-202,1
+J005,2026-11-20,Cash,asset,0,3000.05,BILL-202,1
+J006,2026-11-25,Software expense,expense,450.10,0,BILL-203,1
+J006,2026-11-25,Cash,asset,0,450.10,BILL-203,1
+J007,2026-12-02,Cash,asset,900.00,0,INV-104,1
+J007,2026-12-02,Service revenue,revenue,0,900.00,INV-104,1
+J008,2026-12-03,Software expense,expense,200.00,0,BILL-204,1
+J008,2026-12-03,Cash,asset,0,200.00,BILL-204,1
