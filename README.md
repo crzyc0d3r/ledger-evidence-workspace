@@ -24,18 +24,7 @@ The CLI prints JSON with exact cents, formatted totals, contributing ledger line
 
 ## How evidence stays attached
 
-```mermaid
-flowchart LR
-    CSV[Balanced journal CSV] --> Validate[Validate amounts, dates, roles and sources]
-    Pages[Document page text fixtures] --> Validate
-    Validate --> Ledger[Read-only ledger]
-    Question[Allowed question and date range] --> Calculate[Integer-cent calculation]
-    Ledger --> Calculate
-    Calculate --> Answer[Result and contributing lines]
-    Answer --> Journals[Complete balanced journals]
-    Answer --> Citation[Document ID and page citation]
-    Citation --> Pages
-```
+![Balanced ledger rows and document text support read-only calculations with traceable journal and page evidence.](docs/architecture.svg)
 
 Journal debits must equal credits, and every line must reference an existing text page. Each account keeps one accounting role. Revenue is credits minus debits on revenue accounts; expenses are debits minus credits on expense accounts; profit is revenue minus expenses. Asset, liability and equity lines do not enter profit. Full journals remain available to inspect the counterpart lines.
 
